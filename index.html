@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula JavaScript Projeto 6</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>JokenPô</h1>
+
+        <div class="buttons">
+            <button id="rock" onclick="playHuman('rock')">&#x1F44A;</button>
+            <button id="paper" onclick="playHuman('paper')">&#x1F590;</button>
+            <button id="scissor" onclick="playHuman('scissor')">&#x270c;</button>
+        </div>
+
+        <p class="result"></p>
+
+        <p class="your-score">Sua pontuação: <span class="human">0</span></p>
+        <p class="machine-score">Pontuação da Alexa: <span class="machine">0</span></p>
+
+    </div>
+    <div id="modal" class="modal">
+    <div class="modal-content">
+        <h2>Resultado da Rodada!</h2>
+
+        <p>Sua escolha: <span id="human-choice"></span></p>
+        <p>Escolha da Alexa: <span id="machine-choice"></span></p>
+
+        <h3 id="round-result"></h3>
+
+        <button class="close-btn" onclick="closeModal()">Fechar</button>
+    </div>
+</div>
+
+</body>
+<script src="./script.js"></script>
+
+</html>

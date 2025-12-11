@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url(./istockphoto-1181315370-612x612.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+button {
+    padding: 0;
+    font-size: 60px;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    transition: opacity 0.5s ease-in-out;
+    margin-bottom: 30px;
+    background-color: rgba(132, 132, 132, 0.1);
+    width: 80px;
+    height: auto;
+}
+
+button:hover {
+    opacity: 0.7;
+}
+
+.rock {
+    background: black;
+}
+
+.paper {
+    background: black; 
+}
+
+.scissor {
+    background: black;
+}
+
+p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.your-score span {
+    color: rgb(115, 232, 248)
+}
+
+.machine-score span {
+    color: rgb(255, 73, 73);
+}
+
+/* Fundo escurecido */
+.modal {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Caixa do popup */
+.modal-content {
+    background: rgb(255, 255, 255);
+    padding: 25px;
+    width: 300px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.3);
+    animation: popup 0.3s ease;
+}
+
+@keyframes popup {
+    from { transform: scale(0.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.close-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 10px;
+}
+
+.close-btn:hover {
+    background: #1e40af;
+}
